@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071525">
+<meta name="description" content="MICAN SURVIVAL - 3D survival adventure">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>MICAN SURVIVAL</title>
+</head>
+<body>
+<div id="game"></div>
+<div id="hud">
+  <header><div class="brand">MICAN <span>SURVIVAL</span></div><div class="stats"><span>❤ <b id="health">100</b></span><span>✦ <b id="crystals">0</b></span><span>✚ <b id="medkits">0</b></span><span>⚡ <b id="bots">0</b></span><span>⏱ <b id="time">0</b>s</span></div><button id="pause" class="pause-btn">Ⅱ</button></header>
+  <div class="mission" id="mission">MISSION: Collect 5 energy crystals and survive!</div>
+  <div id="message">Explore the island. Watch out for the sentries!</div><div id="best-time">BEST SURVIVAL: 0s</div><div id="weapon-tip">BLASTER · Press F to fire</div><div id="arsenal"><div class="arsenal-title">ARSENAL</div><button class="weapon-choice selected" data-weapon="blaster">BLASTER</button><button class="weapon-choice" data-weapon="rapid">RAPID</button><button class="weapon-choice" data-weapon="heavy">HEAVY</button><button id="upgrade">UPGRADE · 3 ✦</button><div id="inventory">MEDKITS: <b id="medkit-count">0</b></div><button id="use-medkit">USE KIT (E)</button></div>
+</div>
+<div id="start-screen" class="overlay">
+ <div class="panel"><div class="eyebrow">A MICAN ORIGINAL GAME</div><h1>MICAN<br><span>SURVIVAL</span></h1>
+ <div class="character-pick"><div class="pick-label">CHOOSE YOUR EXPLORER</div><div class="pick-row">
+ <button class="skin-choice selected" data-skin="gold">GOLD</button><button class="skin-choice" data-skin="forest">FOREST</button><button class="skin-choice" data-skin="ice">ICE</button>
+ </div></div>
+ <p>Explore the lost island, collect energy crystals and avoid the robot sentries.</p>
+ <button id="start">START SURVIVING</button><small>WASD / arrow keys to move • Space to pulse • Mobile controls below</small></div>
+</div>
+<div id="pause-screen" class="overlay hidden"><div class="panel"><div class="eyebrow">TAKE A BREAK</div><h2>GAME PAUSED</h2><p>Your progress in this run is safe.</p><button id="resume">RESUME</button></div></div><div id="end-screen" class="overlay hidden"><div class="panel"><div class="eyebrow">MISSION REPORT</div><h2 id="end-title">MISSION COMPLETE</h2><p id="end-copy"></p><button id="restart">PLAY AGAIN</button></div></div>
+<div id="mobile-controls">
+ <div class="pad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div>
+ <div class="action-buttons"><button id="fire">FIRE</button><button id="dash">DASH</button><button id="pulse">PULSE</button></div>
+</div>
+<script type="module" src="game.js"></script>
+</body></html>
